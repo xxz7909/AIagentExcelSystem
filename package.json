@@ -1,0 +1,24 @@
+{
+  "name": "aiagent-excel-system",
+  "version": "0.1.0",
+  "description": "LangChain + MongoDB Excel agent that turns clipboard table text into downloadable spreadsheets.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "cross-env NODE_ENV=development node server.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.12",
+    "@langchain/openai": "^0.3.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "mongodb": "^6.9.0",
+    "nanoid": "^5.0.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
