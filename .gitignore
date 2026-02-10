@@ -1,0 +1,213 @@
+# ============================================
+# AI Agent Excel System - .gitignore
+# ============================================
+
+# ============================================
+# 环境配置文件
+# ============================================
+.env
+.env.local
+.env.*.local
+config.js
+*.local.js
+
+# ============================================
+# 依赖目录
+# ============================================
+node_modules/
+venv/
+env/
+ENV/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ============================================
+# 构建输出
+# ============================================
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ============================================
+# 生成的文件
+# ============================================
+outputs/*.xlsx
+outputs/*.xls
+outputs/*.csv
+backend/outputs/*.xlsx
+backend/outputs/*.xls
+backend/outputs/*.csv
+
+# 保留 outputs 目录本身
+!outputs/.gitkeep
+!backend/outputs/.gitkeep
+
+# ============================================
+# 日志文件
+# ============================================
+*.log
+logs/
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pip-log.txt
+
+# ============================================
+# 操作系统文件
+# ============================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ============================================
+# IDE 和编辑器
+# ============================================
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw[a-z]
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# 测试和覆盖率
+# ============================================
+.coverage
+.pytest_cache/
+.tox/
+htmlcov/
+coverage/
+*.cover
+.hypothesis/
+junit.xml
+.nyc_output/
+
+# ============================================
+# 临时文件
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.cache/
+.temp/
+temp/
+tmp/
+
+# ============================================
+# 数据库文件
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ============================================
+# Package managers
+# ============================================
+# npm
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# ============================================
+# 压缩文件
+# ============================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================
+# 备份文件
+# ============================================
+*.backup
+*.old
+*_backup
+*_old
+
+# ============================================
+# 证书和密钥
+# ============================================
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+
+# ============================================
+# Docker
+# ============================================
+.dockerignore.backup
+docker-compose.override.yml
+
+# ============================================
+# 其他
+# ============================================
+# 上传的用户文件（如果有）
+uploads/
+
+# 会话文件
+sessions/
+
+# 缓存
+.cache/
+*.cache
+
+# Python 特定
+*.so
+*.egg
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Node 特定
+.npm
+.eslintcache
+.node_repl_history
+
+.venv/*
